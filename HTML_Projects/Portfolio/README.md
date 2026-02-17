@@ -1,6 +1,6 @@
 # Yashada Portfolio 🚀
 
-A modern UI/UX portfolio built using HTML, CSS and JavaScript.
+A UI/UX portfolio built using HTML, CSS and JavaScript.
 
 ## 🔥 Live Demo
 👉 https://yj-portfolio-amber.vercel.app/
